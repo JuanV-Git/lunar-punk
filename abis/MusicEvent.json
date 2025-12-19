@@ -1,0 +1,11 @@
+[
+  "function createEvent(string memory _name, string memory _description, uint256 _date, uint256 _price, uint256 _maxTickets, string memory _imageURI, string memory _location) external returns (uint256)",
+  "function purchaseTicket(uint256 _eventId) external",
+  "function confirmAttendance(uint256 _eventId) external",
+  "function getEvent(uint256 _eventId) external view returns (tuple(uint256 id, string name, string description, address organizer, uint256 date, uint256 price, uint256 maxTickets, uint256 ticketsSold, bool active, string imageURI, string location))",
+  "function getActiveEvents() external view returns (tuple(uint256 id, string name, string description, address organizer, uint256 date, uint256 price, uint256 maxTickets, uint256 ticketsSold, bool active, string imageURI, string location)[])",
+  "function getUserEvents(address _user) external view returns (uint256[])",
+  "function eventCount() external view returns (uint256)",
+  "function events(uint256) external view returns (uint256 id, string name, string description, address organizer, uint256 date, uint256 price, uint256 maxTickets, uint256 ticketsSold, bool active, string imageURI, string location)"
+]
+
